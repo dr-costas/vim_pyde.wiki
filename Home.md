@@ -13,4 +13,8 @@ and many more.
 
 Feel free to navigate in this Wiki to find out more and get details on how you can use Vim-PyDE. If you think that this Vi set-up is useful for your work, please star the repo :) 
 
+## Table of contents
+
+* Installation
+
 
