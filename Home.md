@@ -15,6 +15,6 @@ Feel free to navigate in this Wiki to find out more and get details on how you c
 
 ## Table of contents
 
-* [Installation](Installation of Vim PyDE)
+* [[Installation|Installation of Vim PyDE]]
 
 
