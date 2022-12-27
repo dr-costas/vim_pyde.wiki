@@ -117,19 +117,34 @@ This Wiki page is a list of included plugins and their corresponding usage. For 
 
 | Plugin name | Link | Functionality |
 | --- | --- | --- |
-| Vim-Pydocstring | [GitHub repo](https://github.com/heavenshell/vim-pydocstring) | Generate Python docstring to your Python source code. |
+| Vim-Pydocstring | [GitHub repo](https://github.com/heavenshell/vim-pydocstring) | Generate Python docstring to your Python source code |
 
-* [Vim-REPL](https://github.com/sillybun/vim-repl): Vim-REPL is a plugin that offers REPL
-functionalities for Vim.
+# Vim-REPL
 
-* [Vim-Templates](https://github.com/tibabit/vim-templates): Vim-Templates offers usage
-of templates for file types.
+| Plugin name | Link | Functionality |
+| --- | --- | --- |
+| Vim-REPL | [GitHub repo](https://github.com/sillybun/vim-repl) | Best REPL environment for Vim |
 
- * [Vimspector](https://github.com/puremourning/vimspector): Vimspector is a Vim debugger
- with full functionalities.
+# Vim-Templates
 
-* [Vim-Startify](https://github.com/mhinz/vim-startify): Vim-Startify is a plugin that
-adds a nice and fancy start screen.
+| Plugin name | Link | Functionality |
+| --- | --- | --- |
+| Vim-Templates | [GitHub repo](https://github.com/tibabit/vim-templates) | Create files from templates |
 
-* [Vim-Surround](https://github.com/tpope/vim-surround): Vim -Surround provides fast
-ways to alter and add surroundings, e.g. brackets.
+# Vimspector
+
+| Plugin name | Link | Functionality |
+| --- | --- | --- |
+| Vimspector | [GitHub repo](https://github.com/puremourning/vimspector) | A multi-language debugging system for Vim |
+
+# Vim-Startify
+
+| Plugin name | Link | Functionality |
+| --- | --- | --- |
+| Vim-Startify | [GitHub repo](https://github.com/mhinz/vim-startify) | The fancy start screen for Vim |
+
+# Vim-Surround
+
+| Plugin name | Link | Functionality |
+| --- | --- | --- |
+| Vim-Surround | [GitHub repo](https://github.com/tpope/vim-surround) | Delete/change/add parentheses/quotes/XML-tags/much more with ease |
