@@ -1,12 +1,10 @@
-# List of included plugins
-
 This Wiki page is a list of included plugins and their corresponding usage. For every plugin there is a table with the following information: 
 
 * Plugin name
 * Link
 * Functionality (i.e. what is used for) as it is stated by its creator(s)
 
-## Auto pairs
+# Auto pairs
 
 | Plugin name | Link | Functionality |
 | --- | --- | --- |
