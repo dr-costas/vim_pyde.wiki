@@ -1,3 +1,5 @@
+# Intro
+
 Vim-PyDE is a collection of Vim and plugins for Vim, set-up to work together for having a nice Python development environment. Current, the Vim-PyDe supports almost everything (if not more) functionalities that major IDEs have, like VSCode and PyCharm. For example:
 
 * Auto-completion
