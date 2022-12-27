@@ -9,3 +9,15 @@ This Wiki page is a list of included plugins and their corresponding usage. For 
 | Plugin name | Link | Functionality |
 | --- | --- | --- |
 | Auto pairs | [GitHub repo](https://github.com/jiangmiao/auto-pairs) | Insert or delete brackets, parens, quotes in pair |
+
+# Black
+
+| Plugin name | Link | Functionality |
+| --- | --- | --- |
+| Black | [GitHub repo](https://github.com/psf/black) | The Uncompromising Code Formatter |
+
+# Conquer of Completion (CoC)
+
+| Plugin name | Link | Functionality |
+| --- | --- | --- |
+| CoC | [GitHub repo](https://github.com/neoclide/coc.nvim) | Make your Vim/Neovim as smart as VSCode |
