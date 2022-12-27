@@ -21,3 +21,9 @@ This Wiki page is a list of included plugins and their corresponding usage. For 
 | Plugin name | Link | Functionality |
 | --- | --- | --- |
 | CoC | [GitHub repo](https://github.com/neoclide/coc.nvim) | Make your Vim/Neovim as smart as VSCode |
+
+# CSV
+
+| Plugin name | Link | Functionality |
+| --- | --- | --- |
+| CSV | [GitHub repo](https://github.com/chrisbra/csv.vim) | This plugin is used for handling column separated data with Vim |
