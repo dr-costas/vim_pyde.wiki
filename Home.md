@@ -17,5 +17,6 @@ Feel free to navigate in this Wiki to find out more and get details on how you c
 
 * [[Installation|Installation of Vim PyDE]]
 * [[List of utilized plugins|List of utilized plugins]]
+* [[File structure|File structure]]
 
 
