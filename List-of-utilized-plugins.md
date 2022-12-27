@@ -14,25 +14,25 @@ This Wiki page is a list of included plugins and their corresponding usage. For 
 
 | Plugin name | Link | Functionality |
 | --- | --- | --- |
-| Black | [GitHub repo](https://github.com/psf/black) | The Uncompromising Code Formatter |
+| Black | [GitHub repo](https://github.com/psf/black) | The uncompromising Python code formatter |
 
 # Conquer of Completion (CoC)
 
 | Plugin name | Link | Functionality |
 | --- | --- | --- |
-| CoC | [GitHub repo](https://github.com/neoclide/coc.nvim) | Make your Vim/Neovim as smart as VSCode |
+| CoC | [GitHub repo](https://github.com/neoclide/coc.nvim) | Nodejs extension host for vim & neovim, load extensions like VSCode and host language servers. |
 
 # CSV
 
 | Plugin name | Link | Functionality |
 | --- | --- | --- |
-| CSV | [GitHub repo](https://github.com/chrisbra/csv.vim) | This plugin is used for handling column separated data with Vim |
+| CSV | [GitHub repo](https://github.com/chrisbra/csv.vim) | A Filetype plugin for csv files |
 
 # Fuzzy Finder (FZF)
 
 | Plugin name | Link | Functionality |
 | --- | --- | --- |
-| FZF | [GitHub repo](https://github.com/junegunn/fzf.vim) | A general-purpose command-line fuzzy finder |
+| FZF | [GitHub repo](https://github.com/junegunn/fzf.vim) | A general-purpose command-line fuzzy finder for Vim |
 
 # Gruvbox
 
