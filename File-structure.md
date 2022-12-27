@@ -2,16 +2,16 @@ Vim-PyDE consists of different directories and files. In this Wiki page, there i
 
 # File `vimrc`
 
-`vimrc` consists of four major sections and these are, in order of appearance in the `vimrc` file:
+[`vimrc`](https://github.com/dr-costas/vim_pyde/blob/master/vimrc) consists of four major sections and these are, in order of appearance in the [`vimrc`](https://github.com/dr-costas/vim_pyde/blob/master/vimrc) file:
 
 1. Directives that go on-top
 2. Plugins definitions
 3. General settings
 4. Mappings and plugins settings
 
-Each of the above sections consists at least one file. Sections are processed according to their order of appearance in `vimrc` and each of the files in each section is also loaded according to its order of appearance. 
+Each of the above sections consists at least one file. Sections are processed according to their order of appearance in [`vimrc`](https://github.com/dr-costas/vim_pyde/blob/master/vimrc) and each of the files in each section is also loaded according to its order of appearance. 
 
-Below you can find the different sections of `vimrc` along with explanations of what is each section about.
+Below you can find the different sections of [`vimrc`](https://github.com/dr-costas/vim_pyde/blob/master/vimrc) along with explanations of what is each section about.
 
 ## Directives that go on-top
 
