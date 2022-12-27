@@ -68,33 +68,56 @@ This Wiki page is a list of included plugins and their corresponding usage. For 
 
 | Plugin name | Link | Functionality |
 | --- | --- | --- |
-| NERDTree | [GitHub repo](A tree explorer plugin for vim.) | Vim plugin for intensely nerdy commenting powers |
+| NERDTree | [GitHub repo](https://github.com/preservim/nerdtree) | A tree explorer plugin for vim |
 
-(https://github.com/preservim/nerdtree): NERDTree is a file explorer for Vim.
+# NERDTree Git
 
-* [NERDTree Git](https://github.com/Xuyuanp/nerdtree-git-plugin): NERDtree Git is a plugin
-to display git status of files in NERDTree.
+| Plugin name | Link | Functionality |
+| --- | --- | --- |
+| NERDTree Git | [GitHub repo](https://github.com/Xuyuanp/nerdtree-git-plugin) | A plugin of NERDTree showing git status |
 
-* [Python syntax](https://github.com/vim-python/python-syntax): Python syntax is a Python
-syntax highlighting plugin.
 
-* [Tagbar](https://github.com/preservim/tagbar): Tabgbar is a plugin that displays project
-structure/class outline.
+# Python syntax
 
-* [Vim-Devicons](https://github.com/ryanoasis/vim-devicons): Vim-Devicons is a plugin that
-adds icons to files at NERDTree.
+| Plugin name | Link | Functionality |
+| --- | --- | --- |
+| Python syntax | [GitHub repo](https://github.com/vim-python/python-syntax) | Python syntax highlighting for Vim |
 
-* [Vim-Fugitive](https://github.com/tpope/vim-fugitive): Vim-Fugitive is a git wrapper for
-Vim.
+# Tagbar
 
-* [Vim-Gitgutter](https://github.com/airblade/vim-gitgutter): Vim-Gitgutter id a plugin
-that shows git diff in the sign column.
+| Plugin name | Link | Functionality |
+| --- | --- | --- |
+| Tagbar | [GitHub repo](https://github.com/preservim/tagbar) | Vim plugin that displays tags in a window, ordered by scope |
 
-* [Vim-Markdown](https://github.com/preservim/vim-markdown): Vim-Markdown is a plugin that
-offers markdown syntax highlighting.
+# Vim-Devicons
 
-* [Vim-Pydocstring](https://github.com/heavenshell/vim-pydocstring): Vim-Pydocstring offers
-generation of docstrings templates.
+| Plugin name | Link | Functionality |
+| --- | --- | --- |
+| Vim-Devicons | [GitHub repo](https://github.com/ryanoasis/vim-devicons) | Adds file type icons to Vim plugins |
+
+# Vim-Fugitive
+
+| Plugin name | Link | Functionality |
+| --- | --- | --- |
+| Vim-Fugitive | [GitHub repo](https://github.com/tpope/vim-fugitive) | A Git wrapper so awesome, it should be illegal |
+
+# Vim-Gitgutter
+
+| Plugin name | Link | Functionality |
+| --- | --- | --- |
+| Vim-Gitgutter | [GitHub repo](https://github.com/airblade/vim-gitgutter) | A Vim plugin which shows git diff markers in the sign column |
+
+# Vim-Markdown
+
+| Plugin name | Link | Functionality |
+| --- | --- | --- |
+| Vim-Markdown | [GitHub repo](https://github.com/preservim/vim-markdown) | Markdown Vim Mode |
+
+# Vim-Pydocstring
+
+| Plugin name | Link | Functionality |
+| --- | --- | --- |
+| Vim-Pydocstring | [GitHub repo](https://github.com/heavenshell/vim-pydocstring) | Generate Python docstring to your Python source code. |
 
 * [Vim-REPL](https://github.com/sillybun/vim-repl): Vim-REPL is a plugin that offers REPL
 functionalities for Vim.
