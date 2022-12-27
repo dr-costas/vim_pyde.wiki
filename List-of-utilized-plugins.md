@@ -131,12 +131,6 @@ This Wiki page is a list of included plugins and their corresponding usage. For 
 | --- | --- | --- |
 | Vim-Templates | [GitHub repo](https://github.com/tibabit/vim-templates) | Create files from templates |
 
-# Vimspector
-
-| Plugin name | Link | Functionality |
-| --- | --- | --- |
-| Vimspector | [GitHub repo](https://github.com/puremourning/vimspector) | A multi-language debugging system for Vim |
-
 # Vim-Startify
 
 | Plugin name | Link | Functionality |
@@ -148,3 +142,9 @@ This Wiki page is a list of included plugins and their corresponding usage. For 
 | Plugin name | Link | Functionality |
 | --- | --- | --- |
 | Vim-Surround | [GitHub repo](https://github.com/tpope/vim-surround) | Delete/change/add parentheses/quotes/XML-tags/much more with ease |
+
+# Vimspector
+
+| Plugin name | Link | Functionality |
+| --- | --- | --- |
+| Vimspector | [GitHub repo](https://github.com/puremourning/vimspector) | A multi-language debugging system for Vim |
