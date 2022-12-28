@@ -29,15 +29,29 @@ Below you can find the different sections of [`vimrc`](https://github.com/dr-cos
 
 ## Directives that go on-top
 
+This section is meant for including files that are in the [`other_files`](https://github.com/dr-costas/vim_pyde/tree/master/other_files) directory and are not tracked by git. For example, one might want to define the python DLL path for Vim with absolute paths (i.e. specific to their own computer). 
+
+This section will most-likely be removed in future versions.
+
 ## Plugins definitions
+
+In this section of [`vimrc`](https://github.com/dr-costas/vim_pyde/blob/master/vimrc), are the plugins that will be used by Vim. If you have ever used Vim, then this section should be super familiar to you. If not, this is a typical section in every `vimrc` where the plugins that will be loaded by the plugin manager (in Vim-PyDE is Plug) are defined. 
 
 ## General settings
 
+In this section are loaded (i.e. sourced) the general settings for Vim-PyDE. 
+
 ## Mappings and plugins settings
+
+In this section are loaded the different mappings and plugins settings. 
 
 # File `set_up_vim.py`
 
+This file is the main script for installing Vim-PyDE. It is written in Python (requires Python v. >= 3.0) and should be used only once, during the initial installation of Vim-PyDE.
+
 # Directory `vim_settings`
+
+
 
 # Directory `templates`
 
