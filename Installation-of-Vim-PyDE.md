@@ -14,7 +14,7 @@ Assuming that you already are on MacOS, to get Homebrew you need to follow the i
 
 # Installation
 
-The installation of Vim PyDE will happen by running the installation script of Vim PyDE, `set_up_vim.py`. This script will install some packages from Homebrew and GitHub, and (if specified) also Vim from Homebrew. There is some logging functionality which will inform you for each process happening. 
+The installation of Vim PyDE will happen by running the installation script of Vim PyDE, `set_up_vim_pyde.py`. This script will install some packages from Homebrew and GitHub, and (if specified) also Vim from Homebrew. There is some logging functionality which will inform you for each process happening. 
 
 Please refer below for how you can clone the code, what will be installed, and the installation process.
 
@@ -30,7 +30,7 @@ Please note the `~/vim_pyde`, which will clone the Vim PyDE code into your home 
 
 ## What will/can be installed
 
-The following can be installed with the Vim PyDE installation script, `set_up_vim.py`:
+The following can be installed with the Vim PyDE installation script, `set_up_vim_pyde.py`:
 
 * NerdFonts from Homebrew, which are not already available into your system
 * NodeJS from Homebrew
@@ -39,10 +39,10 @@ The following can be installed with the Vim PyDE installation script, `set_up_vi
 * Vim plugins used by Vim PyDE (complete list will be in the Wiki)
 * Universal CTags from Homebrew
 
-You can control whether each of the above will be installed or not, by the flags offered by the `set_up_vim.py` script. To see the full list of flags, you can run
+You can control whether each of the above will be installed or not, by the flags offered by the `set_up_vim_pyde.py` script. To see the full list of flags, you can run
 
 ```bash
-python3 ~/vim_pyde/set_up_vim.py --help
+python3 ~/vim_pyde/set_up_vim_pyde.py --help
 ```
 
 Please note that if no component is specified for installation, then none will be installed. 
@@ -52,13 +52,13 @@ Please note that if no component is specified for installation, then none will b
 To install Vim PyDE and all of the above components, you need to run
 
 ```bash
-python3 ~/vim_pyde/set_up_vim.py --install-everything
+python3 ~/vim_pyde/set_up_vim_pyde.py --install-everything
 ```
 
 If you do not want to install everything (by using the `--install-everything` argument), then you can see the available arguments by running
 
 ```bash
-python3 ~/vim_pyde/set_up_vim.py --help
+python3 ~/vim_pyde/set_up_vim_pyde.py --help
 ```
 
 The above will yield the following output at your terminal
@@ -71,7 +71,7 @@ The above will yield the following output at your terminal
                                /____/                
     
     
-    usage: set_up_vim.py [-h] [--install-fonts] [--install-vim] [--install-plug] [--install-plugins] [--install-nodejs] [--install-universal-ctags] [--install-everything]
+    usage: set_up_vim_pyde.py [-h] [--install-fonts] [--install-vim] [--install-plug] [--install-plugins] [--install-nodejs] [--install-universal-ctags] [--install-everything]
     
     options:
       -h, --help            show this help message and exit
@@ -87,5 +87,5 @@ The above will yield the following output at your terminal
 So, for example, if you want to install only NerdFonts, Vim, Plug, and plugins, you can do
 
 ```bash
-python3 ~/vim_pyde/set_up_vim.py --install-fonts --install-vim --install-plug --install-plugins
+python3 ~/vim_pyde/set_up_vim_pyde.py --install-fonts --install-vim --install-plug --install-plugins
 ```
