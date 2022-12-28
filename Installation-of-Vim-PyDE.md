@@ -1,6 +1,6 @@
 # Requirements
 
-To install the Vim-PyDE you will need the following:
+To install the Vim PyDE you will need the following:
 
 * MacOS
 * Homebrew installed
@@ -14,29 +14,29 @@ Assuming that you already are on MacOS, to get Homebrew you need to follow the i
 
 # Installation
 
-The installation of Vim-PyDE will happen by running the installation script of Vim-PyDE, `set_up_vim.py`. This script will install some packages from Homebrew and GitHub, and (if specified) also Vim from Homebrew. There is some logging functionality which will inform you for each process happening. 
+The installation of Vim PyDE will happen by running the installation script of Vim PyDE, `set_up_vim.py`. This script will install some packages from Homebrew and GitHub, and (if specified) also Vim from Homebrew. There is some logging functionality which will inform you for each process happening. 
 
 Please refer below for how you can clone the code, what will be installed, and the installation process.
 
-## Vim-PyDE code cloning
+## Vim PyDE repository cloning
 
-First of all, you will need to clone the code of the Vim-PyDE. To do this, you can follow the standard procedures from GitHub. In a nutshell, you can just run in your terminal
+First of all, you will need to clone the repository of the Vim PyDE. To do this, you can follow the standard procedures from GitHub. In a nutshell, you can just run in your terminal
 
 ```bash
 git clone git@github.com:dr-costas/vim_pyde.git ~/vim_pyde
 ```
 
-Please note the `~/vim_pyde`, which will clone the Vim-PyDE code into your home directory. This is not needed (i.e. you could clone it wherever you want) but it helps keep things tidy. **In this Wiki, there will be the assumption that you have installed Vim-PyDE into your home directory**. If not, you would need to make the necessary adjustments, whenever needed. 
+Please note the `~/vim_pyde`, which will clone the Vim PyDE code into your home directory. This is not needed (i.e. you could clone it wherever you want) but it helps keep things tidy. **In this Wiki, there will be the assumption that you have installed Vim PyDE into your home directory**. If not, you would need to make the necessary adjustments, whenever needed. 
 
 ## What will/can be installed
 
-The following can be installed with the Vim-PyDE installation script, `set_up_vim.py`:
+The following can be installed with the Vim PyDE installation script, `set_up_vim.py`:
 
 * NerdFonts from Homebrew, which are not already available into your system
 * NodeJS from Homebrew
 * Vim from Homebrew
 * Plug from its [GitHub repo](https://github.com/junegunn/vim-plug)
-* Vim plugins used by Vim-PyDE (complete list will be in the Wiki)
+* Vim plugins used by Vim PyDE (complete list will be in the Wiki)
 * Universal CTags from Homebrew
 
 You can control whether each of the above will be installed or not, by the flags offered by the `set_up_vim.py` script. To see the full list of flags, you can run
@@ -49,7 +49,7 @@ Please note that if no component is specified for installation, then none will b
 
 ## Installation process
 
-To install Vim-PyDE and all of the above components, you need to run
+To install Vim PyDE and all of the above components, you need to run
 
 ```bash
 python3 ~/vim_pyde/set_up_vim.py --install-everything
