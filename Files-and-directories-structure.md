@@ -55,7 +55,25 @@ This file is the main script for installing Vim PyDE. It is written in Python (r
 
 ## Directory `vim_settings`
 
+In the directory [`vim_settings`](https://github.com/dr-costas/vim_pyde/tree/master/vim_settings) are various files that affect the general settings of Vim. These files are:
 
+* [`functions_and_commands.vimsettings`](https://github.com/dr-costas/vim_pyde/blob/master/vim_settings/functions_and_commnads.vimsettings)
+* [`general_settings.vimsettings`](https://github.com/dr-costas/vim_pyde/blob/master/vim_settings/general_settings.vimsettings)
+* [`mappings.vimsettings`](https://github.com/dr-costas/vim_pyde/blob/master/vim_settings/mappings.vimsettings)
+* [`misc_settings.vimsettings`](https://github.com/dr-costas/vim_pyde/blob/master/vim_settings/misc_settings.vimsettings)
+* [`plugins.vimsettings`](https://github.com/dr-costas/vim_pyde/blob/master/vim_settings/plugins.vimsettings)
+
+The extension `.vimsettings` is used by Vim PyDE to define that a file is used by Vim and set-up the proper handling (e.g. syntax highlighting). Below is a brief explanation of each of the aforementioned files. 
+
+### File `functions_and_commands.vimsettings`
+
+### File `general_settings.vimsettings`
+
+### File `mappings.vimsettings `
+
+### File `misc_settings.vimsettings `
+
+### File `plugins.vimsettings `
 
 ## Directory `templates`
 
