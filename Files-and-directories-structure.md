@@ -1,7 +1,7 @@
 Vim PyDE consists of different directories and files. There are three files in the Vim PyDE root directory and five directories. The files are: 
 
 * `vimrc`
-* `set_up_vim.py`
+* `set_up_vim_pyde.py`
 * `README.md`
 
 and the directories are:
@@ -47,7 +47,7 @@ In this section are loaded (i.e. sourced) the general settings for Vim PyDE.
 
 In this section are loaded the different mappings and plugins settings. 
 
-## File `set_up_vim.py`
+## File `set_up_vim_pyde.py`
 
 This file is the main script for installing Vim PyDE. It is written in Python (requires Python v. >= 3.0) and should be used only once, during the initial installation of Vim PyDE.
 
