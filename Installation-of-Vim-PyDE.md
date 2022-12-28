@@ -14,7 +14,7 @@ Assuming that you already are on MacOS, to get Homebrew you need to follow the i
 
 # Installation
 
-The installation of Vim PyDE will happen by running the installation script of Vim PyDE, `set_up_vim_pyde.py`. This script will install some packages from Homebrew and GitHub, and (if specified) also Vim from Homebrew. There is some logging functionality which will inform you for each process happening. 
+The installation of Vim PyDE will happen by running the installation script of Vim PyDE, [`set_up_vim_pyde.py`](https://github.com/dr-costas/vim_pyde/blob/master/set_up_vim_pyde.py). This script will install some packages from Homebrew and GitHub, and (if specified) also Vim from Homebrew. There is some logging functionality which will inform you for each process happening. 
 
 Please refer below for how you can clone the code, what will be installed, and the installation process.
 
@@ -30,7 +30,7 @@ Please note the `~/vim_pyde`, which will clone the Vim PyDE code into your home 
 
 ## What will/can be installed
 
-The following can be installed with the Vim PyDE installation script, `set_up_vim_pyde.py`:
+The following can be installed with the Vim PyDE installation script, [`set_up_vim_pyde.py`](https://github.com/dr-costas/vim_pyde/blob/master/set_up_vim_pyde.py):
 
 * NerdFonts from Homebrew, which are not already available into your system
 * NodeJS from Homebrew
@@ -39,7 +39,7 @@ The following can be installed with the Vim PyDE installation script, `set_up_vi
 * Vim plugins used by Vim PyDE (complete list will be in the Wiki)
 * Universal CTags from Homebrew
 
-You can control whether each of the above will be installed or not, by the flags offered by the `set_up_vim_pyde.py` script. To see the full list of flags, you can run
+You can control whether each of the above will be installed or not, by the flags offered by the [`set_up_vim_pyde.py`](https://github.com/dr-costas/vim_pyde/blob/master/set_up_vim_pyde.py) script. To see the full list of flags, you can run
 
 ```bash
 python3 ~/vim_pyde/set_up_vim_pyde.py --help
