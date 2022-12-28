@@ -1,4 +1,4 @@
-Vim-PyDE consists of different directories and files. There are three files in the Vim-PyDE root directory and five directories. The files are: 
+Vim PyDE consists of different directories and files. There are three files in the Vim PyDE root directory and five directories. The files are: 
 
 * `vimrc`
 * `set_up_vim.py`
@@ -12,7 +12,7 @@ and the directories are:
 * `plugins_directories`
 * `other_files`
 
-In this Wiki page there is the information for each of the above mentioned components of Vim-PyDE, except the `README.md` file. 
+In this Wiki page there is the information for each of the above mentioned components of Vim PyDE, except the `README.md` file. 
 
 # Files in root directory
 
@@ -37,11 +37,11 @@ This section will most-likely be removed in future versions.
 
 ### Plugins definitions
 
-In this section of [`vimrc`](https://github.com/dr-costas/vim_pyde/blob/master/vimrc), are the plugins that will be used by Vim. If you have ever used Vim, then this section should be super familiar to you. If not, this is a typical section in every `vimrc` where the plugins that will be loaded by the plugin manager (in Vim-PyDE is Plug) are defined. 
+In this section of [`vimrc`](https://github.com/dr-costas/vim_pyde/blob/master/vimrc), are the plugins that will be used by Vim. If you have ever used Vim, then this section should be super familiar to you. If not, this is a typical section in every `vimrc` where the plugins that will be loaded by the plugin manager (in Vim PyDE is Plug) are defined. 
 
 ### General settings
 
-In this section are loaded (i.e. sourced) the general settings for Vim-PyDE. 
+In this section are loaded (i.e. sourced) the general settings for Vim PyDE. 
 
 ### Mappings and plugins settings
 
@@ -49,7 +49,7 @@ In this section are loaded the different mappings and plugins settings.
 
 ## File `set_up_vim.py`
 
-This file is the main script for installing Vim-PyDE. It is written in Python (requires Python v. >= 3.0) and should be used only once, during the initial installation of Vim-PyDE.
+This file is the main script for installing Vim PyDE. It is written in Python (requires Python v. >= 3.0) and should be used only once, during the initial installation of Vim PyDE.
 
 # Directories
 
