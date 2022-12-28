@@ -14,7 +14,9 @@ and the directories are:
 
 In this Wiki page there is the information for each of the above mentioned components of Vim-PyDE, except the `README.md` file. 
 
-# File `vimrc`
+# Files in root directory
+
+## File `vimrc`
 
 [`vimrc`](https://github.com/dr-costas/vim_pyde/blob/master/vimrc) consists of four major sections and these are, in order of appearance in the [`vimrc`](https://github.com/dr-costas/vim_pyde/blob/master/vimrc) file:
 
@@ -27,36 +29,38 @@ Each of the above sections consists at least one file. Sections are processed ac
 
 Below you can find the different sections of [`vimrc`](https://github.com/dr-costas/vim_pyde/blob/master/vimrc) along with explanations of what is each section about.
 
-## Directives that go on-top
+### Directives that go on-top
 
 This section is meant for including files that are in the [`other_files`](https://github.com/dr-costas/vim_pyde/tree/master/other_files) directory and are not tracked by git. For example, one might want to define the python DLL path for Vim with absolute paths (i.e. specific to their own computer). 
 
 This section will most-likely be removed in future versions.
 
-## Plugins definitions
+### Plugins definitions
 
 In this section of [`vimrc`](https://github.com/dr-costas/vim_pyde/blob/master/vimrc), are the plugins that will be used by Vim. If you have ever used Vim, then this section should be super familiar to you. If not, this is a typical section in every `vimrc` where the plugins that will be loaded by the plugin manager (in Vim-PyDE is Plug) are defined. 
 
-## General settings
+### General settings
 
 In this section are loaded (i.e. sourced) the general settings for Vim-PyDE. 
 
-## Mappings and plugins settings
+### Mappings and plugins settings
 
 In this section are loaded the different mappings and plugins settings. 
 
-# File `set_up_vim.py`
+## File `set_up_vim.py`
 
 This file is the main script for installing Vim-PyDE. It is written in Python (requires Python v. >= 3.0) and should be used only once, during the initial installation of Vim-PyDE.
 
-# Directory `vim_settings`
+# Directories
+
+## Directory `vim_settings`
 
 
 
-# Directory `templates`
+## Directory `templates`
 
-# Directory `plugins_settings`
+## Directory `plugins_settings`
 
-# Directory `plugins_directories`
+## Directory `plugins_directories`
 
-# Directory `other_files`
+## Directory `other_files`
