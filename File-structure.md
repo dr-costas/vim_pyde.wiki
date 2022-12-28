@@ -1,4 +1,18 @@
-Vim-PyDE consists of different directories and files. In this Wiki page, there is the information for each of these components of Vim-PyDE. 
+Vim-PyDE consists of different directories and files. There are three files in the Vim-PyDE root directory and five directories. The files are: 
+
+* `vimrc`
+* `set_up_vim.py`
+* `README.md`
+
+and the directories are:
+
+* `vim_settings`
+* `templates`
+* `plugins_settings`
+* `plugins_directories`
+* `other_files`
+
+In this Wiki page there is the information for each of the above mentioned components of Vim-PyDE, except the `README.md` file. 
 
 # File `vimrc`
 
