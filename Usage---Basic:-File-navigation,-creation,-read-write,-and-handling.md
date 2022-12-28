@@ -22,5 +22,6 @@ Files are opened with three different ways:
 
 ## Moving and renaming
 
+## File preview
 
 
