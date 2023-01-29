@@ -30,6 +30,15 @@ To view the documentation of methods, functions, or anything else, you can use `
 
 # Goto capabilities
 
+In Vim PyDE you can jump to definition, usage, type-definition and others. These are implemented by [CoC](https://github.com/neoclide/coc.nvim) and are defined in the file [`plugins_settings/coc.vimsettings`, line 71](https://github.com/dr-costas/vim_pyde/blob/5b06f46f7f743159b514619271a382de8498c547/plugins_settings/coc.vimsettings#L71). Specifically, you can: 
+
+* Jump to **definition**, either in the same tab or in a new tab opened vertically. This is done with `gd` or `<leader>gd` (`<leader>` is the `,`, thus the latter is `,gd`).
+* Jump to **type-definition**, either in the same tab or in a new tab opened vertically. This is done with `gy` or `<leader>gy` (`<leader>` is the `,`, thus the latter is `,gy`).
+* Jump to **implementation**, either in the same tab or in a new tab opened vertically. This is done with `gi` or `<leader>gi` (`<leader>` is the `,`, thus the latter is `,gi`).
+* Jump to **references**, either in the same tab or in a new tab opened vertically. This is done with `gr` or `<leader>gr` (`<leader>` is the `,`, thus the latter is `,gr`).
+
+For the advanced users, there is always the jumping to bookmarks, but if you know what this is then you know and how to do it. 
+
 # Reformatting
 
 # Auto-import
